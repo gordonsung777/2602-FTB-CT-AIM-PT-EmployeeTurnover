@@ -1,0 +1,13 @@
+{
+  "base_url": "/jupyterlab/default/",
+  "hostname": "0.0.0.0",
+  "password": false,
+  "pid": 149,
+  "port": 8888,
+  "root_dir": "/home/sagemaker-user",
+  "secure": false,
+  "sock": "",
+  "token": "",
+  "url": "http://default:8888/jupyterlab/default/",
+  "version": "2.18.2"
+}

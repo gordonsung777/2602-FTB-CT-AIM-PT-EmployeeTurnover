@@ -1,0 +1,16 @@
+0 verbose cli /opt/conda/bin/node /opt/conda/bin/npm
+1 info using npm@11.16.0
+2 info using node@v20.19.6
+3 silly config load:file:/opt/conda/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/sagemaker-user/.npmrc
+5 silly config load:file:/opt/conda/etc/npmrc
+6 verbose title npm prefix
+7 verbose argv "prefix" "--global"
+8 verbose logfile logs-max:10 dir:/home/sagemaker-user/.npm/_logs/2026-06-25T04_12_30_615Z-
+9 verbose logfile /home/sagemaker-user/.npm/_logs/2026-06-25T04_12_30_615Z-debug-0.log
+10 verbose cwd /home/sagemaker-user
+11 verbose os Linux 6.12.88-119.157.amzn2023.x86_64
+12 verbose node v20.19.6
+13 verbose npm  v11.16.0
+14 verbose exit 0
+15 info ok
